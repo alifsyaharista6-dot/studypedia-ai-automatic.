@@ -1,0 +1,21 @@
+{
+  "name": "studypedia-ai-commerce",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "node scripts/check-env.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.49.1",
+    "docx": "^9.1.1",
+    "exceljs": "^4.4.0",
+    "pdfkit": "^0.16.0",
+    "pptxgenjs": "^3.12.0",
+    "archiver": "^7.0.1"
+  },
+  "devDependencies": {
+    "netlify-cli": "^23.0.0"
+  }
+}
